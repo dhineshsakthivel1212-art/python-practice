@@ -1,4 +1,3 @@
-# 01 - Variables and Data Types
 name = "Dhinesh"
 age = 21
 height = 5.7
