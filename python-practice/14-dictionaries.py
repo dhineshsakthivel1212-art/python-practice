@@ -1,4 +1,3 @@
-# 06 - Dictionaries
 student = {
     "name": "Dhinesh",
     "age": 21,
