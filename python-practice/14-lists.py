@@ -1,4 +1,3 @@
-# 04 - Lists
 fruits = ["apple", "banana", "mango"]
 print("Original:", fruits)
 
