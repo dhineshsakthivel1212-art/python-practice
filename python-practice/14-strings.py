@@ -1,6 +1,4 @@
-# 03 - Strings
 message = "  Hello Python  "
-
 print("Original:", message)
 print("Strip:", message.strip())
 print("Upper:", message.upper())
