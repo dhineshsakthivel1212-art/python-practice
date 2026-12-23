@@ -8,3 +8,6 @@ print(greet("Dhinesh"))
 print("Sum:", add(10, 20))
 introduce("Dhinesh")
 introduce("Arun", "Chennai")
+def is_even(number):
+    return number % 2 == 0
+print(is_even(8))  
